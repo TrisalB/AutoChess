@@ -147,3 +147,165 @@ String waitForMoveLine() {
       handleCommand(cmd);
     }
   }
+
+  // LED - TRISAL
+
+  uint32_t colorOf(String name) {
+    if (name == "RED") return strip.Color(255,0,0);
+    if (name == "GREEN") return strip.Color(0,255,0);
+    if (name == "BLUE") return strip.Color(0,0,255);
+    if (name == "WHITE") return strip.Color(255,255,255);
+    return strip.Color(0,0,0) 
+  }
+
+  uint16_t ledIndexOf(uint8_t row, uint8_t col) {
+    if (row % 2 == 0) {
+      return (row * NUM_COLS) + col;
+    } else {
+      return (row * NUM_COLS) + (NUM_COLS - 1 - col);
+      }
+    }
+
+  void ledBoot() {
+    strip.clear();
+    for (uint8_t i = 0; i < LED_COUNT; i++) {
+    strip.setPixelColor(i, strip.Color(20,20,20));
+    strip.show();
+    delay(8);
+    }
+    delay(100);
+    strip.clear();
+    strip.show();
+  }
+
+  void ledTest() {
+    for (uint8_t i = 0; i < LED_COUNT; i++) {
+      if (i % 3 == 0) strip.setPixelColor(i, strip.Color(255,0,0));
+      else if (i % 3 == 0) strip.setPixelColor(i, strip.Color(0,255,0));
+      else strip.setPixelColor(i, strip.Color(0,0,255));
+    }
+    strip.show();
+  }
+
+  void ledRender() {
+    strip.show();
+  }
+
+  bool checkStartPosition() {
+    for (uint8_t c = 0; c < NUM_COLS; c++) {
+      if (!boardState[0][c] || !boardState[1][c]) return false;
+      if (!boardState[6][c] || !boardState[7][c]) return false;
+    }
+    return true;
+  }
+
+  void newGame() {
+    strip.clear();
+    if (checkStartPosition()) {
+      strip.setPixelColor(ledIxdexOf(0,4), colorOf("GREEN"));
+      strip.setPixelColor(ledIxdexOf(7,4), colorOf("GREEN"));
+    } else {
+      for (uint8_t c = 0; c < NUM_COLS; c++) {
+        strip.setPixelColor(ledIndexOf(0,c), colorOf("RED"));
+        strip.setPixelColor(ledIndexOf(7,c), colorOf("RED"));
+      }
+    }
+    strip.show();
+  }
+
+  void syncBoard() {
+    for (uint8_t r = 0; r < NUM_ROWS; r++) {
+      for (uint8_t c = 0; c < NUM_COLS; c++) {
+        int16_t reading = readSquare(r, c);
+        bool occupied = abs(reading - neutralBaseline[r][c]) > DETECT_DELTA;
+        boardState[r][c] = occupied;
+        lastStableState[r][c] = occupied;
+      }
+    }
+  }
+
+  // GANTRY MOVE -- AI CODE
+
+  void performRobotMove(String uciMove, bool forcePlayerPolarity) {
+    Serial.printf("GANTRY:BEGIN %s POL=%d\n", uciMove.c_str(), forcePlayerPolarity ? 1 : 0);
+
+    String response = waitForMoveLine();
+    if (response.indexOf("OK") >= 0) {
+      Serial.println("GANTRY:COMPLETE");
+    } else {
+      Serial.printf("GANTRY:ERROR %s\n", response.c_str());
+  }
+}
+
+  // HANDLE - TRISAL
+
+  void handleCommand(String cmd) {
+    cmd.trim();
+
+    if (cmd == "CALIBRATE") {
+      calibrate();
+      Serial.println("ACK CALIBRATE");
+    }
+    else if (cmd == "NEW_GAME") {
+      newGame();
+      Serial.println("ACK NEW_GAME");
+    }
+    else if (cmd == "SYNC") {
+      syncBoard();
+      Serial.println("ACK SYNC");
+    }
+    else if (cmd.startsWith("MOVE ")) {
+      String moveCode = cmd.substring(5);
+      performRobotMove(moveCode, false);
+      Serial.println("ACK MOVE");
+    }
+    else if (cmd.startsWith("LED ")) {
+      int r = cmd.substring(4, 5).toInt();
+      int c = cmd.substring(6, 7).toInt();
+      String colName = cmd.substring(8);
+      strip.setPixelColor(ledIndexOf(r, c), colorOf(colName));
+      strip.show();
+      Serial.println("ACK LED");
+    }
+    else {
+      Serial.println("ERR UNKNOWN_COMMAND");
+    }
+  }
+
+  void setup() {
+    Serial.begin(115200);
+    while (!Serial && millis() < 2000);
+
+    pinMode(MUX_ROW_A, OUTPUT);
+    pinMode(MUX_ROW_B, OUTPUT);
+    pinMode(MUX_ROW_C, OUTPUT);
+    pinMode(MUX_ROW_EN, OUTPUT);
+    digitalWrite(ANALOG_PIN, LOW);
+    
+    pinMode(MUX_COL_A, OUTPUT);
+    pinMode(MUX_COL_B, OUTPUT);
+    pinMode(MUX_COL_C, OUTPUT);
+    pinMode(ANALOG_PIN, INTPUT);
+
+    analogReadResolution(12);
+
+    strip.begin();
+    strip.setBrightness(LED_BRIGHTNESS);
+    strip.show();
+
+    loadCalibration();
+    ledBoot();
+    syncBoard();
+
+    Serial.println("AutoChess V2 Firmware Ready");
+  }
+
+  void loop() {
+    updateLiftOverlay();
+    pollSerial();
+    yield();
+  }
+
+
+
+}
