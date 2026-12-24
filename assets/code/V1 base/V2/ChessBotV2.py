@@ -262,4 +262,87 @@ class AutoChess:
         self.clock.switch()
         self.analyzer.request(self.board)
 
-    
+    def _handle_player_move(self, uci):
+        """validate & commit move from uci"""
+        try: 
+            move = chess.Move.from_uci(uci)
+            if move not in self.board.legal_moves:
+                self.toast("Illegal Move!")
+                return False
+        except Exception:
+            return False
+        self._record(move)
+        return True
+
+    def bot_reply(self):
+        result = self.play_engine.play(self.board, chess.engine.Limit(time=1.0))
+        best = result.move
+        self._record(best)
+        suffix = "#" if self.board.is_checkmate() else ("+" if self.board.is_check() else "")
+        self.link.send(best.uci() + suffix)
+        self._wait_confirm()
+
+    def finish_if_over(self):
+        if self.board.is_game_over() or self.clock.is_flagged():
+            self.state = "OVER"
+            return True
+        return False
+
+    def _handle_input(self, cmd):
+        if cmd == "quit":
+            self.state = "EXIT"
+        elif cmd == "undo":
+            self.do_undo()
+        elif self.state == "PLAY" and self.human_turn():
+            if self._handle_player_move(cmd):
+                if not self.finish_if_over():
+                    self.bot_reply()
+                self.finish_if_over()
+
+    def confirm(self, prompt):
+        val = input(f"{prompt} (y/n): ")
+        return val.lower().startswith("y")
+
+    def _draw(self):
+        sys.stdout.write("\033[H\033[J")
+        print(f"Status: {self.state} | {str(self.clock)}")
+        print(self.board)
+        print("\nCommands: [move, undo, quit]")
+
+    def run(self):
+        self.begin_play()
+        while self.state != "EXIT":
+            self.service()
+            self._draw()
+            i = input("cmd > ")
+            self._handle_input(i)
+
+def parse_args():
+    """Parse command-line arguments for the chess bot."""
+    p = argparse.ArgumentParser()
+    p.add_argument("--port", default=SERIAL_PORT)
+    p.add_argument("--baud", type=int, default=BAUD)
+    p.add_argument("--elo", type=int, default=1300)
+    p.add_argument("--tc", default=DEFAULT_TIME_CONTROL)
+    return p.parse_args()
+
+
+def main():
+    """Start the chess bot and clean up resources on exit."""
+    args = parse_args()
+    play_engine = chess.engine.SimpleEngine.popen_uci(STOCKFISH_PATH)
+    analyzer = Analyzer(STOCKFISH_PATH)
+    link = EspLink(args.port, args.baud)
+    bot = AutoChess(link, play_engine, analyzer)
+    bot.elo(args.elo)
+    bot.tc(args.tc)
+    try:
+        bot.run()
+    finally:
+        play_engine.quit()
+        analyzer.close()
+        link.close()
+
+
+if __name__ == "__main__":
+    main()
