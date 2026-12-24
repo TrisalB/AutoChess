@@ -189,6 +189,8 @@ class Analyzer:
         self.t.join(0.5)
         self.engine.quit()
 
+# CORE FUNCTIONS
+
 class AutoChess:
     def __init__(self, link, play_engine, analyzer):
         self.link = link
