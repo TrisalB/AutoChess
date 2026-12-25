@@ -18,7 +18,7 @@ link: [Onshape](https://cad.onshape.com/documents/99b2a23a4d4e95cc70b59873/w/868
 
 There are two PCBs on the project. One that's the actual chessboard with LEDs and sensors that tell a piece's location (and knows what color it is via switched polarities) so they can be moved by electromagnets under the board on a gantry. The other PCB is the control board with the buttons, rotary encoder, and displays.
 
-**Control Board PCB**
+# Control Board PCB
 
 <img width="600" height="443" alt="Screenshot 2026-12-24 at 1 52 58 PM" src="https://github.com/user-attachments/assets/230d5c05-f8fc-4a33-94ce-fa3dd46e50b0" />
 
@@ -26,10 +26,12 @@ There are two PCBs on the project. One that's the actual chessboard with LEDs an
 
 <img width="328" height="293" alt="Screenshot 2026-12-24 at 1 54 27 PM" src="https://github.com/user-attachments/assets/7377d122-665c-4294-9571-f9d88d13ec7d" />
 
-**Chess Board PCB**
+# Chess Board PCB
+
 <img width="859" height="850" alt="image" src="https://github.com/user-attachments/assets/018ad9b4-03e2-4922-beea-b2c14d9a37ab" />
 
 <img width="1182" height="825" alt="image" src="https://github.com/user-attachments/assets/37f55288-ecb6-4de2-a9a7-8997991137c7" />
+
 <img width="591" height="588" alt="image" src="https://github.com/user-attachments/assets/b27b288c-380d-41ff-b5d5-2176e24ca71d" />
 
 <img width="591" height="593" alt="image" src="https://github.com/user-attachments/assets/b581048e-ed57-4c8c-b4e2-94872622571a" />
