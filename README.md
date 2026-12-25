@@ -38,39 +38,40 @@ There are two PCBs on the project. One that's the actual chessboard with LEDs an
 
 # BOM
 
-Part	Qty	Unit Price	Total Price	Link	Total w/Shipping
-ESP32 Dev Board (38-pin USB-C)	1	$8.00	$8.00	DigiKey	—
-5V 50N Electromagnet (25mm × 20mm)	1	$9.15	$9.15	Harfington	—
-DRV8872 / DRV8871 Motor Driver Breakout	1	$7.50	$7.50	Adafruit	—
-AH49FNTR-G1 Linear Hall Effect Sensor	64	$0.58	$37.12	DigiKey	—
-Momentary Tactile Switch (6mm × 6mm)	2	$0.00	$0.00	Self sourced	—
-Barrel Jack Extension (5.5 × 2.1mm)	1	$0.93	$0.93	DigiKey	—
-Power Supply (7.5V / Universal 36W, 5.5 × 2.1mm)	1	$15.90	$15.90	Amazon	—
-TMC2208 / TMC2209 Stepper Driver	2	$3.99	$7.98	PiBot	—
-Nema 17 Pancake Stepper Motor (22.5mm)	2	$10.50	$21.00	Amazon	—
-Linear Rod (8mm × 250mm: shortRod)	2	$6.99	$6.99	Amazon	—
-Linear Rod (8mm × 265mm: longRod)	2	$9.90	$9.90	Surplus Select	—
-Sleeve Bearing (8mm ID × 10mm OD × 15mm)	2	$7.39	$7.39	Amazon	—
-Sleeve Bearing (8mm ID × 10mm OD × 6mm)	6	$6.59	$6.59	Amazon	—
-2GT Timing Belt (6mm width, 5m roll)	1	$9.88	$9.88	Walmart	—
-2GT Belt Pulley (20 Teeth, 5mm ID)	2	$9.78	$9.78	Vipih	—
-2GT Idler Pulley (3mm ID, 9.7mm OD, 8.5mm H)	12	$5.28 per 5 × 3	$15.84	eBay	—
-Neodymium Magnets (8mm × 2mm)	32	$7.99	$7.99	Amazon	—
-M3 Button Head Screws (30mm/22mm/12mm/6mm)	26	$11.28	$11.28	eBay	—
-M3 Washers (0.5mm thick) & M3 Heat-Set Inserts	72	$1.59	$3.18	Zoro	—
-Rubber Feet (3mm ID × 12mm OD × 6mm H)	4	$6.26	$6.26	Harfington	—
-Raspberry Pi 5 (2GB RAM)	1	$77.99	$77.99	Micro Center	—
-2.4" SPI TFT LCD Display (240×320, ILI9341/ST7789)	2	$10.99	$21.98	Waveshare	—
-EC11 Rotary Encoder Breakout Module	1	$2.90	$2.90	DigiKey	—
-74HC4051 Multiplexer ICs (for 8×8 Hall matrix)	1	$3.50	$3.50	DigiKey	—
-74HC138 Multiplexer ICs (for 8×8 Hall matrix)	1	$1.95	$1.95	TI	—
-WS2812B Addressable LED Strip (5V, 60 LEDs/m, 2m)	1	$2.75	$2.75	AliExpress	—
-5V 3A Buck Converter (steps 7.5V down to 5V logic/LEDs)	1	$9.95	$9.95	Adafruit	—
-Custom Main PCB Fabrication (5-pack via JLCPCB)	1	$160.00	$160.00	JLCPCB	—
-2x20 Socket Riser Header	1	$1.95	$1.95	Adafruit	—
-1x8 Female Header Socket	2	$0.60	$0.60	ProtoSupplies	—
-MicroSD Card (32GB+ for Raspberry Pi OS & Stockfish)	1	$10.99	$10.99	Amazon	—
-Total			$497.22		$599.12
+| Part | Qty | Unit Price | Total Price | Link | Total w/Shipping |
+|---|---|---|---|---|---|
+| ESP32 Dev Board (38-pin USB-C) | 1 | $8.00 | $8.00 | [DigiKey](https://www.digikey.com/en/products/detail/espressif-systems/ESP32-DEVKITM-1/13532113) | — |
+| 5V 50N Electromagnet (25mm × 20mm) | 1 | $9.15 | $9.15 | [Harfington](https://www.harfington.com/products/p-1089988?variant=42124278137081) | — |
+| DRV8872 / DRV8871 Motor Driver Breakout | 1 | $7.50 | $7.50 | [Adafruit](https://www.adafruit.com/product/3190) | — |
+| AH49FNTR-G1 Linear Hall Effect Sensor | 64 | $0.58 | $37.12 | [DigiKey](https://www.digikey.com/en/products/detail/diodes-incorporated/AH49FNTR-G1/4470723) | — |
+| Momentary Tactile Switch (6mm × 6mm) | 2 | $0.00 | $0.00 | Self sourced | — |
+| Barrel Jack Extension (5.5 × 2.1mm) | 1 | $0.93 | $0.93 | [DigiKey](https://www.digikey.com/en/products/detail/ease-electronics/P0101E/21815929) | — |
+| Power Supply (7.5V / Universal 36W, 5.5 × 2.1mm) | 1 | $15.90 | $15.90 | [Amazon](https://www.amazon.com/dp/B07N18XN84) | — |
+| TMC2208 / TMC2209 Stepper Driver | 2 | $3.99 | $7.98 | [PiBot](https://www.pibot.com/stepper-motor-driver-tmc2208.html) | — |
+| Nema 17 Pancake Stepper Motor (22.5mm) | 2 | $10.50 | $21.00 | [Amazon](https://www.amazon.com/dp/B0B93PNYCP) | — |
+| Linear Rod (8mm × 250mm: shortRod) | 2 | $6.99 | $6.99 | [Amazon](https://www.amazon.com/dp/B0BNL4VVW4) | — |
+| Linear Rod (8mm × 265mm: longRod) | 2 | $9.90 | $9.90 | [Surplus Select](https://www.surplusselect.com/products/lot-of-2-new-thomson-8mm-x-10-9-16-268mm-60-case-60-rockwell-c-linear-rod?variant=39749759369302) | — |
+| Sleeve Bearing (8mm ID × 10mm OD × 15mm) | 2 | $7.39 | $7.39 | [Amazon](https://www.amazon.com/dp/B07SLYD55F?th=1) | — |
+| Sleeve Bearing (8mm ID × 10mm OD × 6mm) | 6 | $6.59 | $6.59 | [Amazon](https://www.amazon.com/dp/B07SN3RBKW?th=1) | — |
+| 2GT Timing Belt (6mm width, 5m roll) | 1 | $9.88 | $9.88 | [Walmart](https://www.walmart.com/ip/21105701557?selectedSellerId=101133943) | — |
+| 2GT Belt Pulley (20 Teeth, 5mm ID) | 2 | $9.78 | $9.78 | [Vipih](https://vipih.com/products/2pcs-gt2-20t-5mm-bore-aluminum-timing-belt-pulley-for-3d-printer-parts?variant=40951511842981) | — |
+| 2GT Idler Pulley (3mm ID, 9.7mm OD, 8.5mm H) | 12 | $5.28 per 5 × 3 | $15.84 | [eBay](https://www.ebay.com/itm/298328937413) | — |
+| Neodymium Magnets (8mm × 2mm) | 32 | $7.99 | $7.99 | [Amazon](https://www.amazon.com/dp/B0CDH2HCV9?th=1) | — |
+| M3 Button Head Screws (30mm/22mm/12mm/6mm) | 26 | $11.28 | $11.28 | [eBay](https://www.ebay.com/itm/297991716839) | — |
+| M3 Washers (0.5mm thick) & M3 Heat-Set Inserts | 72 | $1.59 | $3.18 | [Zoro](https://www.zoro.com/zoro-select-flat-washer-for-screw-size-m3-stainless-steel-plain-finish-50-pk-m554200300001/i/G5323647/) | — |
+| Rubber Feet (3mm ID × 12mm OD × 6mm H) | 4 | $6.26 | $6.26 | [Harfington](https://www.harfington.com/products/p-1487105?variant=47150958575865) | — |
+| Raspberry Pi 5 (2GB RAM) | 1 | $77.99 | $77.99 | [Micro Center](https://www.microcenter.com/product/683269/product) | — |
+| 2.4" SPI TFT LCD Display (240×320, ILI9341/ST7789) | 2 | $10.99 | $21.98 | [Waveshare](https://www.waveshare.com/2.4inch-lcd-module.htm) | — |
+| EC11 Rotary Encoder Breakout Module | 1 | $2.90 | $2.90 | [DigiKey](https://www.digikey.com/en/products/detail/dfrobot/SEN0235/7597223) | — |
+| 74HC4051 Multiplexer ICs (for 8×8 Hall matrix) | 1 | $3.50 | $3.50 | [DigiKey](https://www.digikey.com/en/products/detail/sparkfun-electronics/13906/6193600) | — |
+| 74HC138 Multiplexer ICs (for 8×8 Hall matrix) | 1 | $1.95 | $1.95 | [TI](https://www.ti.com/product/SN74HC138/part-details/SN74HC138N) | — |
+| WS2812B Addressable LED Strip (5V, 60 LEDs/m, 2m) | 1 | $2.75 | $2.75 | [AliExpress](https://www.aliexpress.us/item/3256808371099875.html) | — |
+| 5V 3A Buck Converter (steps 7.5V down to 5V logic/LEDs) | 1 | $9.95 | $9.95 | [Adafruit](https://www.adafruit.com/product/1385) | — |
+| Custom Main PCB Fabrication (5-pack via JLCPCB) | 1 | $160.00 | $160.00 | [JLCPCB](https://jlcpcb.com/user-center/orders/) | — |
+| 2x20 Socket Riser Header | 1 | $1.95 | $1.95 | [Adafruit](https://www.adafruit.com/product/4079) | — |
+| 1x8 Female Header Socket | 2 | $0.60 | $0.60 | [ProtoSupplies](https://protosupplies.com/product/header-female-1x8/) | — |
+| MicroSD Card (32GB+ for Raspberry Pi OS & Stockfish) | 1 | $10.99 | $10.99 | [Amazon](https://www.amazon.com/dp/B08KSSXKYR?th=1) | — |
+| **Total** | | | **$497.22** | | **$599.12** |
 
 # Credits
 [Inspiration video](https://www.youtube.com/watch?v=tLgXvUgsYmw)
