@@ -71,7 +71,7 @@ There are two PCBs on the project. One that's the actual chessboard with LEDs an
 | 2x20 Socket Riser Header | 1 | $1.95 | $1.95 | [Adafruit](https://www.adafruit.com/product/4079) | — |
 | 1x8 Female Header Socket | 2 | $0.60 | $0.60 | [ProtoSupplies](https://protosupplies.com/product/header-female-1x8/) | — |
 | MicroSD Card (32GB+ for Raspberry Pi OS & Stockfish) | 1 | $10.99 | $10.99 | [Amazon](https://www.amazon.com/dp/B08KSSXKYR?th=1) | — |
-| **Total** | | | **$497.22** | | **$599.12** |
+| **Total** | | | **$497.22** | | **$577.12** |
 
 # Credits
 [Inspiration video](https://www.youtube.com/watch?v=tLgXvUgsYmw)
