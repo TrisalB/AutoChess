@@ -36,42 +36,65 @@ There are two PCBs on the project. One that's the actual chessboard with LEDs an
 
 <img width="591" height="593" alt="image" src="https://github.com/user-attachments/assets/b581048e-ed57-4c8c-b4e2-94872622571a" />
 
-# BOM
-
-| Part | Qty | Unit Price | Total Price | Link | Total w/Shipping |
-|---|---|---|---|---|---|
-| ESP32 Dev Board (38-pin USB-C) | 1 | $8.00 | $8.00 | [DigiKey](https://www.digikey.com/en/products/detail/espressif-systems/ESP32-DEVKITM-1/13532113) | — |
-| 5V 50N Electromagnet (25mm × 20mm) | 1 | $9.15 | $9.15 | [Harfington](https://www.harfington.com/products/p-1089988?variant=42124278137081) | — |
-| DRV8872 / DRV8871 Motor Driver Breakout | 1 | $7.50 | $7.50 | [Adafruit](https://www.adafruit.com/product/3190) | — |
-| AH49FNTR-G1 Linear Hall Effect Sensor | 64 | $0.58 | $37.12 | [DigiKey](https://www.digikey.com/en/products/detail/diodes-incorporated/AH49FNTR-G1/4470723) | — |
-| Momentary Tactile Switch (6mm × 6mm) | 2 | $0.00 | $0.00 | Self sourced | — |
-| Barrel Jack Extension (5.5 × 2.1mm) | 1 | $0.93 | $0.93 | [DigiKey](https://www.digikey.com/en/products/detail/ease-electronics/P0101E/21815929) | — |
-| Power Supply (7.5V / Universal 36W, 5.5 × 2.1mm) | 1 | $15.90 | $15.90 | [Amazon](https://www.amazon.com/dp/B07N18XN84) | — |
-| TMC2208 / TMC2209 Stepper Driver | 2 | $3.99 | $7.98 | [PiBot](https://www.pibot.com/stepper-motor-driver-tmc2208.html) | — |
-| Nema 17 Pancake Stepper Motor (22.5mm) | 2 | $10.50 | $21.00 | [Amazon](https://www.amazon.com/dp/B0B93PNYCP) | — |
-| Linear Rod (8mm × 250mm: shortRod) | 2 | $6.99 | $6.99 | [Amazon](https://www.amazon.com/dp/B0BNL4VVW4) | — |
-| Linear Rod (8mm × 265mm: longRod) | 2 | $9.90 | $9.90 | [Surplus Select](https://www.surplusselect.com/products/lot-of-2-new-thomson-8mm-x-10-9-16-268mm-60-case-60-rockwell-c-linear-rod?variant=39749759369302) | — |
-| Sleeve Bearing (8mm ID × 10mm OD × 15mm) | 2 | $7.39 | $7.39 | [Amazon](https://www.amazon.com/dp/B07SLYD55F?th=1) | — |
-| Sleeve Bearing (8mm ID × 10mm OD × 6mm) | 6 | $6.59 | $6.59 | [Amazon](https://www.amazon.com/dp/B07SN3RBKW?th=1) | — |
-| 2GT Timing Belt (6mm width, 5m roll) | 1 | $9.88 | $9.88 | [Walmart](https://www.walmart.com/ip/21105701557?selectedSellerId=101133943) | — |
-| 2GT Belt Pulley (20 Teeth, 5mm ID) | 2 | $9.78 | $9.78 | [Vipih](https://vipih.com/products/2pcs-gt2-20t-5mm-bore-aluminum-timing-belt-pulley-for-3d-printer-parts?variant=40951511842981) | — |
-| 2GT Idler Pulley (3mm ID, 9.7mm OD, 8.5mm H) | 12 | $5.28 per 5 × 3 | $15.84 | [eBay](https://www.ebay.com/itm/298328937413) | — |
-| Neodymium Magnets (8mm × 2mm) | 32 | $7.99 | $7.99 | [Amazon](https://www.amazon.com/dp/B0CDH2HCV9?th=1) | — |
-| M3 Button Head Screws (30mm/22mm/12mm/6mm) | 26 | $11.28 | $11.28 | [eBay](https://www.ebay.com/itm/297991716839) | — |
-| M3 Washers (0.5mm thick) & M3 Heat-Set Inserts | 72 | $1.59 | $3.18 | [Zoro](https://www.zoro.com/zoro-select-flat-washer-for-screw-size-m3-stainless-steel-plain-finish-50-pk-m554200300001/i/G5323647/) | — |
-| Rubber Feet (3mm ID × 12mm OD × 6mm H) | 4 | $6.26 | $6.26 | [Harfington](https://www.harfington.com/products/p-1487105?variant=47150958575865) | — |
-| Raspberry Pi 5 (2GB RAM) | 1 | $77.99 | $77.99 | [Micro Center](https://www.microcenter.com/product/683269/product) | — |
-| 2.4" SPI TFT LCD Display (240×320, ILI9341/ST7789) | 2 | $10.99 | $21.98 | [Waveshare](https://www.waveshare.com/2.4inch-lcd-module.htm) | — |
-| EC11 Rotary Encoder Breakout Module | 1 | $2.90 | $2.90 | [DigiKey](https://www.digikey.com/en/products/detail/dfrobot/SEN0235/7597223) | — |
-| 74HC4051 Multiplexer ICs (for 8×8 Hall matrix) | 1 | $3.50 | $3.50 | [DigiKey](https://www.digikey.com/en/products/detail/sparkfun-electronics/13906/6193600) | — |
-| 74HC138 Multiplexer ICs (for 8×8 Hall matrix) | 1 | $1.95 | $1.95 | [TI](https://www.ti.com/product/SN74HC138/part-details/SN74HC138N) | — |
-| WS2812B Addressable LED Strip (5V, 60 LEDs/m, 2m) | 1 | $2.75 | $2.75 | [AliExpress](https://www.aliexpress.us/item/3256808371099875.html) | — |
-| 5V 3A Buck Converter (steps 7.5V down to 5V logic/LEDs) | 1 | $9.95 | $9.95 | [Adafruit](https://www.adafruit.com/product/1385) | — |
-| Custom Main PCB Fabrication (5-pack via JLCPCB) | 1 | $160.00 | $160.00 | [JLCPCB](https://jlcpcb.com/user-center/orders/) | — |
-| 2x20 Socket Riser Header | 1 | $1.95 | $1.95 | [Adafruit](https://www.adafruit.com/product/4079) | — |
-| 1x8 Female Header Socket | 2 | $0.60 | $0.60 | [ProtoSupplies](https://protosupplies.com/product/header-female-1x8/) | — |
-| MicroSD Card (32GB+ for Raspberry Pi OS & Stockfish) | 1 | $10.99 | $10.99 | [Amazon](https://www.amazon.com/dp/B08KSSXKYR?th=1) | — |
-| **Total** | | | **$497.22** | | **$577.12** |
+Part,Qty,Unit Price,Total Price,Link,Total w/Shipping
+"Chessboard PCB (JLCPCB, 5 pack, 300x300mm, pick 1.2mm thick)",1,67.7,67.70,https://cart.jlcpcb.com/quote,
+"Control Panel PCB (JLCPCB, 5 pack, 71.25x180.25mm)",1,10.2,10.20,https://cart.jlcpcb.com/quote,
+Raspberry Pi 5 (1GB),1,45,45.00,https://www.canakit.com/raspberry-pi-5-1gb.html,
+ESP32-WROOM Dev Board (USB-C),1,7.99,7.99,https://www.microcenter.com/product/704601/inland-esp32-wroom-core-board-with-usb-c-wifi-bluetooth-dual-core-microcontroller-for-arduino,
+MicroSD Card (32GB),1,6.99,6.99,https://www.microcenter.com/product/658457/micro-center-32gb-microsdhc-card-class-10-flash-memory-card-with-adapter,
+DRV8871 Motor Driver Breakout,1,7.49,7.49,https://www.microcenter.com/product/613664/adafruit-industries-drv8871-dc-motor-driver-breakout-board-36a-max,
+M3 Nuts in printed hex pockets (replaces heat-set inserts),1,0,0.00,included in the M3 screw kit,
+Keycaps for the key switches,5,0,0.00,3D printed,
+Encoder knob,1,0,0.00,3D printed,
+"Power Supply (7.5V / Universal 36W, 5.5 x 2.1mm)",1,15.9,15.90,https://www.amazon.com/dp/B07N18XN84,
+Nema 17 Pancake Stepper Motor (22.5mm),2,10.5,21.00,https://www.amazon.com/dp/B0B93PNYCP,
+"Linear Rod (8mm x 250mm, 2 pack)",1,6.99,6.99,https://www.amazon.com/dp/B0BNL4VVW4,
+Sleeve Bearing (8mm ID x 10mm OD x 15mm),2,0,0.00,3D printed,
+Sleeve Bearing (8mm ID x 10mm OD x 6mm),6,0,0.00,3D printed,
+Neodymium Magnets (8mm x 2mm),1,7.99,7.99,https://www.amazon.com/dp/B0CDH2HCV9,
+"Linear Rod (8mm x 268mm, 2 pack)",1,9.9,9.90,https://www.surplusselect.com/products/lot-of-2-new-thomson-8mm-x-10-9-16-268mm-60-case-60-rockwell-c-linear-rod,
+5V 50N Electromagnet (25mm x 20mm),1,9.59,9.59,https://www.walmart.com/ip/203167825,
+"Feet (12mm x 6mm, 3D print from the CAD)",4,0,0.00,3D printed,
+"M3 Button Head Screws, Nuts and Washers Kit (stainless, 6-20mm, pick M3 480pcs)",1,9.21,9.21,https://www.aliexpress.us/item/3256806738728641.html,
+"49E Linear Hall Sensor SOT-23 (30 pack, pick 30PCS)",3,3.29,9.87,https://www.aliexpress.us/item/3256806643944307.html,
+TMC2209 Stepper Driver (MKS),2,5.15,10.30,https://www.aliexpress.us/item/3256806770475420.html,
+"2.4in SPI Display ILI9341 (240x320, 8 pin)",2,7.75,15.50,https://www.aliexpress.us/item/3256813433288043.html,
+"2GT Timing Belt (6mm wide, 5m)",1,5.83,5.83,https://www.aliexpress.us/item/2251832625518193.html,
+"2GT Pulley (20 teeth, 5mm bore, 6mm belt)",2,1.26,2.52,https://www.aliexpress.us/item/3256810400041633.html,
+"2GT Smooth Idler (3mm bore, 5 pack)",3,3.19,9.57,https://www.aliexpress.us/item/3256813368595550.html,
+"5V Buck Converter (Mini560, pick 5V)",1,2.27,2.27,https://www.aliexpress.us/item/3256812275892714.html,
+MX Key Switches (10 pack),1,2.95,2.95,https://www.aliexpress.us/item/3256812094633334.html,
+"JST SH 1.0mm Cable, 10 pin (single head, 30cm, 10 pack)",1,6.49,6.49,https://www.aliexpress.us/item/3256804098040339.html,
+"JST SH 1.0mm Cable, 6 pin (single head, 30cm, 10 pack)",1,4.15,4.15,https://www.aliexpress.us/item/3256804098040339.html,
+SK6812MINI-E Reverse Mount LED,70,0.0654,4.58,https://www.lcsc.com/product-detail/C5149201.html,
+Rotary Encoder (EC11E type),1,2.41,2.41,https://www.lcsc.com/product-detail/C370970.html,
+74HC138PW Decoder (TSSOP-16),5,0.1382,0.69,https://www.lcsc.com/product-detail/C47455.html,
+74HC4051PW Multiplexer (TSSOP-16),5,0.1855,0.93,https://www.lcsc.com/product-detail/C5645.html,
+SN74AHCT1G125 Level Shifter,5,0.1342,0.67,https://www.lcsc.com/product-detail/C7484.html,
+AO3401A P-Channel MOSFET,10,0.0795,0.80,https://www.lcsc.com/product-detail/C15127.html,
+"JST SH Plug, 10 pin (SM10B)",3,0.4353,1.31,https://www.lcsc.com/product-detail/C160409.html,
+"JST SH Plug, 6 pin (SM06B)",5,0.6651,3.33,https://www.lcsc.com/product-detail/C160405.html,
+100nF Capacitor 0603,100,0.0043,0.43,https://www.lcsc.com/product-detail/C14663.html,
+1nF Capacitor 0603,100,0.0042,0.42,https://www.lcsc.com/product-detail/C100040.html,
+22uF Capacitor 0805,20,0.045,0.90,https://www.lcsc.com/product-detail/C45783.html,
+10uF Capacitor 0805,20,0.0222,0.44,https://www.lcsc.com/product-detail/C15850.html,
+10k Resistor 0603,100,0.0014,0.14,https://www.lcsc.com/product-detail/C25804.html,
+330 ohm Resistor 0603,100,0.0014,0.14,https://www.lcsc.com/product-detail/C23138.html,
+100 ohm Resistor 0603,100,0.0014,0.14,https://www.lcsc.com/product-detail/C22775.html,
+2x20 Female Socket,1,0.4328,0.43,https://www.lcsc.com/product-detail/C132132.html,
+1x8 Female Header Socket (5 pack),5,0.116,0.58,https://www.lcsc.com/product-detail/C27438.html,
+"DC Power Jack (5.5mm, 10 pack)",10,0.0539,0.54,https://www.lcsc.com/product-detail/C16214.html,
+Momentary Tactile Switch (6mm x 6mm),2,0,0.00,self sourced,
+"Shipping: JLCPCB, both boards together, DHL Express DDP (estimate)",1,37.73,37.73,,
+Shipping: LCSC,1,9.74,9.74,,
+Shipping: AliExpress idlers and pulleys,1,8.69,8.69,,
+Shipping: Surplus Select,1,6.66,6.66,,
+Shipping: CanaKit (estimate),1,9.95,9.95,,
+"Shipping: AliExpress allowance, in case the free shipping offer does not combine (estimate)",1,5,5.00,,
+Duty on the LCSC order (estimate),1,6,6.00,,
+"Duty on the JLCPCB order, 35% (estimate)",1,27.27,27.27,,
+NYC sales tax 8.875% (on everything except JLCPCB),,,20.98,,
+Total,,,314.28,,446.30
 
 # Credits
 [Inspiration video](https://www.youtube.com/watch?v=tLgXvUgsYmw)
