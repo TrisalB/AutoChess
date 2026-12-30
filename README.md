@@ -58,8 +58,44 @@ There are two PCBs on the project. One that's the actual chessboard with LEDs an
 | Feet (12mm x 6mm, 3D print from the CAD) | 4 | $0.00 | $0.00 | 3D printed |  |
 | M3 Button Head Screws, Nuts and Washers Kit (stainless, 6-20mm, pick M3 480pcs) | 1 | $9.21 | $9.21 | [aliexpress.us](https://www.aliexpress.us/item/3256806738728641.html) |  |
 | 49E Linear Hall Sensor SOT-23 (30 pack, pick 30PCS) | 3 | $3.29 | $9.87 | [aliexpress.us](https://www.aliexpress.us/item/3256806643944307.html) |  |
-| TMC2209
-
+| TMC2209 Stepper Driver (MKS) | 2 | $5.15 | $10.30 | [aliexpress.us](https://www.aliexpress.us/item/3256806770475420.html) |  |
+| 2.4in SPI Display ILI9341 (240x320, 8 pin) | 2 | $7.75 | $15.50 | [aliexpress.us](https://www.aliexpress.us/item/3256813433288043.html) |  |
+| 2GT Timing Belt (6mm wide, 5m) | 1 | $5.83 | $5.83 | [aliexpress.us](https://www.aliexpress.us/item/2251832625518193.html) |  |
+| 2GT Pulley (20 teeth, 5mm bore, 6mm belt) | 2 | $1.26 | $2.52 | [aliexpress.us](https://www.aliexpress.us/item/3256810400041633.html) |  |
+| 2GT Smooth Idler (3mm bore, 5 pack) | 3 | $3.19 | $9.57 | [aliexpress.us](https://www.aliexpress.us/item/3256813368595550.html) |  |
+| 5V Buck Converter (Mini560, pick 5V) | 1 | $2.27 | $2.27 | [aliexpress.us](https://www.aliexpress.us/item/3256812275892714.html) |  |
+| MX Key Switches (10 pack) | 1 | $2.95 | $2.95 | [aliexpress.us](https://www.aliexpress.us/item/3256812094633334.html) |  |
+| JST SH 1.0mm Cable, 10 pin (single head, 30cm, 10 pack) | 1 | $6.49 | $6.49 | [aliexpress.us](https://www.aliexpress.us/item/3256804098040339.html) |  |
+| JST SH 1.0mm Cable, 6 pin (single head, 30cm, 10 pack) | 1 | $4.15 | $4.15 | [aliexpress.us](https://www.aliexpress.us/item/3256804098040339.html) |  |
+| SK6812MINI-E Reverse Mount LED | 70 | $0.0654 | $4.58 | [lcsc.com](https://www.lcsc.com/product-detail/C5149201.html) |  |
+| Rotary Encoder (EC11E type) | 1 | $2.41 | $2.41 | [lcsc.com](https://www.lcsc.com/product-detail/C370970.html) |  |
+| 74HC138PW Decoder (TSSOP-16) | 5 | $0.1382 | $0.69 | [lcsc.com](https://www.lcsc.com/product-detail/C47455.html) |  |
+| 74HC4051PW Multiplexer (TSSOP-16) | 5 | $0.1855 | $0.93 | [lcsc.com](https://www.lcsc.com/product-detail/C5645.html) |  |
+| SN74AHCT1G125 Level Shifter | 5 | $0.1342 | $0.67 | [lcsc.com](https://www.lcsc.com/product-detail/C7484.html) |  |
+| AO3401A P-Channel MOSFET | 10 | $0.0795 | $0.80 | [lcsc.com](https://www.lcsc.com/product-detail/C15127.html) |  |
+| JST SH Plug, 10 pin (SM10B) | 3 | $0.4353 | $1.31 | [lcsc.com](https://www.lcsc.com/product-detail/C160409.html) |  |
+| JST SH Plug, 6 pin (SM06B) | 5 | $0.6651 | $3.33 | [lcsc.com](https://www.lcsc.com/product-detail/C160405.html) |  |
+| 100nF Capacitor 0603 | 100 | $0.0043 | $0.43 | [lcsc.com](https://www.lcsc.com/product-detail/C14663.html) |  |
+| 1nF Capacitor 0603 | 100 | $0.0042 | $0.42 | [lcsc.com](https://www.lcsc.com/product-detail/C100040.html) |  |
+| 22uF Capacitor 0805 | 20 | $0.045 | $0.90 | [lcsc.com](https://www.lcsc.com/product-detail/C45783.html) |  |
+| 10uF Capacitor 0805 | 20 | $0.0222 | $0.44 | [lcsc.com](https://www.lcsc.com/product-detail/C15850.html) |  |
+| 10k Resistor 0603 | 100 | $0.0014 | $0.14 | [lcsc.com](https://www.lcsc.com/product-detail/C25804.html) |  |
+| 330 ohm Resistor 0603 | 100 | $0.0014 | $0.14 | [lcsc.com](https://www.lcsc.com/product-detail/C23138.html) |  |
+| 100 ohm Resistor 0603 | 100 | $0.0014 | $0.14 | [lcsc.com](https://www.lcsc.com/product-detail/C22775.html) |  |
+| 2x20 Female Socket | 1 | $0.4328 | $0.43 | [lcsc.com](https://www.lcsc.com/product-detail/C132132.html) |  |
+| 1x8 Female Header Socket (5 pack) | 5 | $0.116 | $0.58 | [lcsc.com](https://www.lcsc.com/product-detail/C27438.html) |  |
+| DC Power Jack (5.5mm, 10 pack) | 10 | $0.0539 | $0.54 | [lcsc.com](https://www.lcsc.com/product-detail/C16214.html) |  |
+| Momentary Tactile Switch (6mm x 6mm) | 2 | $0.00 | $0.00 | self sourced |  |
+| Shipping: JLCPCB, both boards together, DHL Express DDP (estimate) | 1 | $37.73 | $37.73 |  |  |
+| Shipping: LCSC | 1 | $9.74 | $9.74 |  |  |
+| Shipping: AliExpress idlers and pulleys | 1 | $8.69 | $8.69 |  |  |
+| Shipping: Surplus Select | 1 | $6.66 | $6.66 |  |  |
+| Shipping: CanaKit (estimate) | 1 | $9.95 | $9.95 |  |  |
+| Shipping: AliExpress allowance, in case the free shipping offer does not combine (estimate) | 1 | $5.00 | $5.00 |  |  |
+| Duty on the LCSC order (estimate) | 1 | $6.00 | $6.00 |  |  |
+| Duty on the JLCPCB order, 35% (estimate) | 1 | $27.27 | $27.27 |  |  |
+| NYC sales tax 8.875% (on everything except JLCPCB) |  |  | $20.98 |  |  |
+| **Total** |  |  | **$314.28** |  | **$446.30** |
 # Credits
 [Inspiration video](https://www.youtube.com/watch?v=tLgXvUgsYmw)
 --> [OG Github](https://github.com/JoshuaStanleyRobotics/ChessBot-V1/tree/main/)
