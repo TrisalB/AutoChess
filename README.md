@@ -36,66 +36,29 @@ There are two PCBs on the project. One that's the actual chessboard with LEDs an
 
 <img width="591" height="593" alt="image" src="https://github.com/user-attachments/assets/b581048e-ed57-4c8c-b4e2-94872622571a" />
 
-Bill of materials
-Part	Qty	Unit Price	Total Price	Link	Total w/Shipping
-Chessboard PCB (JLCPCB, 5 pack, 300x300mm, pick 1.2mm thick)	1	$67.70	$67.70	cart.jlcpcb.com	
-Control Panel PCB (JLCPCB, 5 pack, 71.25x180.25mm)	1	$10.20	$10.20	cart.jlcpcb.com	
-Raspberry Pi 5 (1GB)	1	$45.00	$45.00	canakit.com	
-ESP32-WROOM Dev Board (USB-C)	1	$7.99	$7.99	microcenter.com	
-MicroSD Card (32GB)	1	$6.99	$6.99	microcenter.com	
-DRV8871 Motor Driver Breakout	1	$7.49	$7.49	microcenter.com	
-M3 Nuts in printed hex pockets (replaces heat-set inserts)	1	$0.00	$0.00	included in the M3 screw kit	
-Keycaps for the key switches	5	$0.00	$0.00	3D printed	
-Encoder knob	1	$0.00	$0.00	3D printed	
-Power Supply (7.5V / Universal 36W, 5.5 x 2.1mm)	1	$15.90	$15.90	amazon.com	
-Nema 17 Pancake Stepper Motor (22.5mm)	2	$10.50	$21.00	amazon.com	
-Linear Rod (8mm x 250mm, 2 pack)	1	$6.99	$6.99	amazon.com	
-Sleeve Bearing (8mm ID x 10mm OD x 15mm)	2	$0.00	$0.00	3D printed	
-Sleeve Bearing (8mm ID x 10mm OD x 6mm)	6	$0.00	$0.00	3D printed	
-Neodymium Magnets (8mm x 2mm)	1	$7.99	$7.99	amazon.com	
-Linear Rod (8mm x 268mm, 2 pack)	1	$9.90	$9.90	surplusselect.com	
-5V 50N Electromagnet (25mm x 20mm)	1	$9.59	$9.59	walmart.com	
-Feet (12mm x 6mm, 3D print from the CAD)	4	$0.00	$0.00	3D printed	
-M3 Button Head Screws, Nuts and Washers Kit (stainless, 6-20mm, pick M3 480pcs)	1	$9.21	$9.21	aliexpress.us	
-49E Linear Hall Sensor SOT-23 (30 pack, pick 30PCS)	3	$3.29	$9.87	aliexpress.us	
-TMC2209 Stepper Driver (MKS)	2	$5.15	$10.30	aliexpress.us	
-2.4in SPI Display ILI9341 (240x320, 8 pin)	2	$7.75	$15.50	aliexpress.us	
-2GT Timing Belt (6mm wide, 5m)	1	$5.83	$5.83	aliexpress.us	
-2GT Pulley (20 teeth, 5mm bore, 6mm belt)	2	$1.26	$2.52	aliexpress.us	
-2GT Smooth Idler (3mm bore, 5 pack)	3	$3.19	$9.57	aliexpress.us	
-5V Buck Converter (Mini560, pick 5V)	1	$2.27	$2.27	aliexpress.us	
-MX Key Switches (10 pack)	1	$2.95	$2.95	aliexpress.us	
-JST SH 1.0mm Cable, 10 pin (single head, 30cm, 10 pack)	1	$6.49	$6.49	aliexpress.us	
-JST SH 1.0mm Cable, 6 pin (single head, 30cm, 10 pack)	1	$4.15	$4.15	aliexpress.us	
-SK6812MINI-E Reverse Mount LED	70	$0.07	$4.58	lcsc.com	
-Rotary Encoder (EC11E type)	1	$2.41	$2.41	lcsc.com	
-74HC138PW Decoder (TSSOP-16)	5	$0.14	$0.69	lcsc.com	
-74HC4051PW Multiplexer (TSSOP-16)	5	$0.19	$0.93	lcsc.com	
-SN74AHCT1G125 Level Shifter	5	$0.13	$0.67	lcsc.com	
-AO3401A P-Channel MOSFET	10	$0.08	$0.80	lcsc.com	
-JST SH Plug, 10 pin (SM10B)	3	$0.44	$1.31	lcsc.com	
-JST SH Plug, 6 pin (SM06B)	5	$0.67	$3.33	lcsc.com	
-100nF Capacitor 0603	100	$0.00	$0.43	lcsc.com	
-1nF Capacitor 0603	100	$0.00	$0.42	lcsc.com	
-22uF Capacitor 0805	20	$0.04	$0.90	lcsc.com	
-10uF Capacitor 0805	20	$0.02	$0.44	lcsc.com	
-10k Resistor 0603	100	$0.00	$0.14	lcsc.com	
-330 ohm Resistor 0603	100	$0.00	$0.14	lcsc.com	
-100 ohm Resistor 0603	100	$0.00	$0.14	lcsc.com	
-2x20 Female Socket	1	$0.43	$0.43	lcsc.com	
-1x8 Female Header Socket (5 pack)	5	$0.12	$0.58	lcsc.com	
-DC Power Jack (5.5mm, 10 pack)	10	$0.05	$0.54	lcsc.com	
-Momentary Tactile Switch (6mm x 6mm)	2	$0.00	$0.00	self sourced	
-Shipping: JLCPCB, both boards together, DHL Express DDP (estimate)	1	$37.73	$37.73		
-Shipping: LCSC	1	$9.74	$9.74		
-Shipping: AliExpress idlers and pulleys	1	$8.69	$8.69		
-Shipping: Surplus Select	1	$6.66	$6.66		
-Shipping: CanaKit (estimate)	1	$9.95	$9.95		
-Shipping: AliExpress allowance, in case the free shipping offer does not combine (estimate)	1	$5.00	$5.00		
-Duty on the LCSC order (estimate)	1	$6.00	$6.00		
-Duty on the JLCPCB order, 35% (estimate)	1	$27.27	$27.27		
-NYC sales tax 8.875% (on everything except JLCPCB)			$20.98		
-Total			$314.28		$446.30
+| Part | Qty | Unit Price | Total Price | Link | Total w/Shipping |
+| :--- | ---: | ---: | ---: | :--- | ---: |
+| Chessboard PCB (JLCPCB, 5 pack, 300x300mm, pick 1.2mm thick) | 1 | $67.70 | $67.70 | [cart.jlcpcb.com](https://cart.jlcpcb.com/quote) |  |
+| Control Panel PCB (JLCPCB, 5 pack, 71.25x180.25mm) | 1 | $10.20 | $10.20 | [cart.jlcpcb.com](https://cart.jlcpcb.com/quote) |  |
+| Raspberry Pi 5 (1GB) | 1 | $45.00 | $45.00 | [canakit.com](https://www.canakit.com/raspberry-pi-5-1gb.html) |  |
+| ESP32-WROOM Dev Board (USB-C) | 1 | $7.99 | $7.99 | [microcenter.com](https://www.microcenter.com/product/704601/inland-esp32-wroom-core-board-with-usb-c-wifi-bluetooth-dual-core-microcontroller-for-arduino) |  |
+| MicroSD Card (32GB) | 1 | $6.99 | $6.99 | [microcenter.com](https://www.microcenter.com/product/658457/micro-center-32gb-microsdhc-card-class-10-flash-memory-card-with-adapter) |  |
+| DRV8871 Motor Driver Breakout | 1 | $7.49 | $7.49 | [microcenter.com](https://www.microcenter.com/product/613664/adafruit-industries-drv8871-dc-motor-driver-breakout-board-36a-max) |  |
+| M3 Nuts in printed hex pockets (replaces heat-set inserts) | 1 | $0.00 | $0.00 | included in the M3 screw kit |  |
+| Keycaps for the key switches | 5 | $0.00 | $0.00 | 3D printed |  |
+| Encoder knob | 1 | $0.00 | $0.00 | 3D printed |  |
+| Power Supply (7.5V / Universal 36W, 5.5 x 2.1mm) | 1 | $15.90 | $15.90 | [amazon.com](https://www.amazon.com/dp/B07N18XN84) |  |
+| Nema 17 Pancake Stepper Motor (22.5mm) | 2 | $10.50 | $21.00 | [amazon.com](https://www.amazon.com/dp/B0B93PNYCP) |  |
+| Linear Rod (8mm x 250mm, 2 pack) | 1 | $6.99 | $6.99 | [amazon.com](https://www.amazon.com/dp/B0BNL4VVW4) |  |
+| Sleeve Bearing (8mm ID x 10mm OD x 15mm) | 2 | $0.00 | $0.00 | 3D printed |  |
+| Sleeve Bearing (8mm ID x 10mm OD x 6mm) | 6 | $0.00 | $0.00 | 3D printed |  |
+| Neodymium Magnets (8mm x 2mm) | 1 | $7.99 | $7.99 | [amazon.com](https://www.amazon.com/dp/B0CDH2HCV9) |  |
+| Linear Rod (8mm x 268mm, 2 pack) | 1 | $9.90 | $9.90 | [surplusselect.com](https://www.surplusselect.com/products/lot-of-2-new-thomson-8mm-x-10-9-16-268mm-60-case-60-rockwell-c-linear-rod) |  |
+| 5V 50N Electromagnet (25mm x 20mm) | 1 | $9.59 | $9.59 | [walmart.com](https://www.walmart.com/ip/203167825) |  |
+| Feet (12mm x 6mm, 3D print from the CAD) | 4 | $0.00 | $0.00 | 3D printed |  |
+| M3 Button Head Screws, Nuts and Washers Kit (stainless, 6-20mm, pick M3 480pcs) | 1 | $9.21 | $9.21 | [aliexpress.us](https://www.aliexpress.us/item/3256806738728641.html) |  |
+| 49E Linear Hall Sensor SOT-23 (30 pack, pick 30PCS) | 3 | $3.29 | $9.87 | [aliexpress.us](https://www.aliexpress.us/item/3256806643944307.html) |  |
+| TMC2209
 
 # Credits
 [Inspiration video](https://www.youtube.com/watch?v=tLgXvUgsYmw)
